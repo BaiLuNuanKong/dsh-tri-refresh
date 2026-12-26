@@ -79,4 +79,8 @@ node --test tests/browser.mjs
 
 ## 许可与致谢
 
-[MIT](LICENSE)。整合了 [dsh-page-refresh](https://github.com/KeHua000/dsh-page-refresh) 的客户端重建、[dsh-quick-reload](https://github.com/lyjsyyds/dsh-quick-reload) 的资源重取，以及 [dsh-unlag](https://github.com/regrevia/dsh-unlag) 的宿主重载与导航保护。各上游署名见许可证。
+[MIT](LICENSE)。感谢三个同样采用 MIT 许可证的上游项目。
+
+- [dsh-page-refresh](https://github.com/KeHua000/dsh-page-refresh) 提供客户端资源重建的实现，感谢 KeHua000 和项目贡献者。
+- [dsh-quick-reload](https://github.com/lyjsyyds/dsh-quick-reload) 提供缓存清理与资源重取的实现，感谢 LYJS（lyjsyyds）。
+- [dsh-unlag](https://github.com/regrevia/dsh-unlag) 提供宿主重载与导航保护的实现，感谢 regrevia。

@@ -1,11 +1,9 @@
 MIT License
 
 Copyright (c) 2026 dsh-tri-refresh contributors
-
-This plugin merges refresh capabilities from three MIT-licensed upstreams:
-  - dsh-page-refresh   Copyright (c) 2026 dsh-page-refresh contributors (KeHua000)
-  - dsh-quick-reload   Copyright (c) 2026 LYJS (lyjsyyds)
-  - dsh-unlag          Copyright (c) 2026 regrevia
+Copyright (c) 2026 dsh-page-refresh contributors
+Copyright (c) 2026 LYJS
+Copyright (c) 2026 regrevia
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
